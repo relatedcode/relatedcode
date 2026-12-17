@@ -6,7 +6,7 @@ I’m a software engineer and the founder of [Related Code](https://relatedcode.
 
 ### What I’m building
 
-- **[iwantmy.ai](https://iwantmy.ai/welcome#bots)** run recurring jobs, remember what happened last time and ask for approval before making changes in connected apps.
+- **[iwantmy.ai](https://iwantmy.ai/welcome#bots)** runs recurring jobs, remembers what happened last time and asks for approval before making changes in connected apps.
 - **[Z8Connect](https://z8connect.com)** gives agents access to thousands of services through REST and MCP. You choose the tools, set spending limits and inspect each call.
 - **[iwantmy.app](https://iwantmy.app)** lets you build a mobile app by describing it in plain English. If a change fails, the last working version stays live.
 - **[OneDeploy](https://onedeploy.co)** runs open-source apps on their own servers and handles setup, TLS certificates and encrypted backups.
